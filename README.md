@@ -4,8 +4,8 @@
 ![GitHub last commit](https://img.shields.io/github/last-commit/BassamXYZ/digit-recognition-paper)
 
 ## Original Papers
-[Handwritten Digit Recognition with a Back-Propagation Network](https://proceedings.neurips.cc/paper_files/paper/1989/hash/53c3bce66e43be4f209556518c2fcb54-Abstract.html)
 
+[Handwritten Digit Recognition with a Back-Propagation Network](https://proceedings.neurips.cc/paper_files/paper/1989/hash/53c3bce66e43be4f209556518c2fcb54-Abstract.html)
 
 ## Getting Started
 
@@ -25,11 +25,11 @@ pip install -r requirements.txt
 If you use this implementation in your research, please cite the original paper and link to this repository:
 
 ```bibtex
-@misc{researchpaperimpl2023,
-  title = {Research Paper Implementations},
+@misc{digitrecognitionpaper2025,
+  title = {Handwritten Digit Recognition with a Back-Propagation Network},
   author = {Bassam Ahmad},
   year = {2025},
-  howpublished = {\url{https://github.com/yourusername/research-paper-implementations}},
+  howpublished = {\url{https://github.com/yourusername/digit-recognition-paper}},
 }
 ```
 
